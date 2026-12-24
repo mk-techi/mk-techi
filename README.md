@@ -34,7 +34,7 @@
 
 <samp>
 
-**19-year-old fullstack developer** based in France.
+**20-year-old fullstack developer** based in France.
 
 - 🔭 Building **[Selvio](https://selvio.io)** — comparison pages that rank, deployed & monitored automatically
 - 🛠️ **Next.js · Nuxt · TypeScript** on the product side, **programmatic SEO** on the growth side
