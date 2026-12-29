@@ -39,7 +39,7 @@
 - 🔭 Building **[Selvio](https://selvio.io)** — comparison pages that rank, deployed & monitored automatically
 - 🛠️ **Next.js · Nuxt · TypeScript** on the product side, **programmatic SEO** on the growth side
 - 🎓 Student at **42 Paris** — C/C++, systems, algorithms
-- 📦 2 products in production, **1.3M+ users reached**, 30,000+ pages ranked
+- 📦 2 products shipped, **1.3M+ users reached**, 30,000+ pages ranked
 - 🌍 Available for **freelance & remote** — EN / FR / RU
 
 </samp>
@@ -96,7 +96,7 @@ Discord server directory & AI tools hub. **1,500+ servers indexed, 1.3M+ cumulat
 <td width="50%" valign="top">
 
 ### 📈 [Productivity Hub](https://productivity-hub.app/en)
-`in production` `3 platforms`
+`temporarily unavailable` `3 platforms`
 
 All-in-one productivity & health app on web, desktop and Android. AI coach, 3D data viz, autonomous SEO pipeline. Self-hosted with Docker + GitHub Actions CI/CD.
 
